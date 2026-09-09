@@ -1,8 +1,8 @@
 # Hi, I'm Ayodele 👋
 
-Embedded Systems Engineer building toward healthtech and wearables. I design and ship firmware and hardware end to end, from schematic to production device.
+Embedded Systems Engineer working across energy systems and healthtech hardware. PCB design, firmware, and on-device machine learning, applied to real deployed devices, not just prototypes.
 
-Currently leading electrical and embedded systems work at **Vectar Energy**, building **EcoWise**, an ESP32-S3 based industrial energy monitoring platform (OTA updates, Modbus energy accounting, BLE provisioning, FreeRTOS architecture).
+Currently leading electrical and embedded systems work at **Vectar Energy**, building **EcoWise**, an espressif based industrial energy monitoring platform. Alongside that, I design and build healthtech hardware: wearables, patient monitoring systems, and safety devices.
 
 B.Eng. Biomedical Engineering, University of Ilorin (2025).
 
