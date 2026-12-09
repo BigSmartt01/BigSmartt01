@@ -1,41 +1,33 @@
-# Hi, I'm Ayodele 👋
+# Smart Ayomide Ayodele
 
-Embedded Systems Engineer working across energy systems and healthtech hardware. PCB design, firmware, and on-device machine learning, applied to real deployed devices, not just prototypes.
+**AI Automation + Embedded Systems Engineer**
 
-Currently leading electrical and embedded systems work at **Vectar Energy**, building **EcoWise**, an espressif based industrial energy monitoring platform. Alongside that, I design and build healthtech hardware: wearables, patient monitoring systems, and safety devices.
+I design n8n workflows, AI agents, and MCP tool servers that qualify leads, answer customers, and keep CRM data current. Background in electrical and embedded work: ESP32 firmware, Zephyr, Modbus telemetry, KiCad boards.
 
-B.Eng. Biomedical Engineering, University of Ilorin (2025).
+**[Portfolio](https://smartayodele.is-a.dev)** · [LinkedIn](https://www.linkedin.com/in/bigsmartt) · [X](https://x.com/Smart__Ayo) · [Hackster](https://www.hackster.io/BigSmartt) · [ayosmart129@gmail.com](mailto:ayosmart129@gmail.com)
 
----
+Lead Electrical & Embedded Systems Engineer at Vectar Energy (Innov8 Hub). B.Eng. Biomedical Engineering, University of Ilorin (2025).
 
-### 🔭 Featured Work
+## AI automation
 
-**[Wearable Fall Detection System](https://github.com/BigSmartt01/Fall_Sensor)**
-ESP32-C3 wearable running a quantized int8 CNN on-device (95%+ accuracy, 97%+ fall recall). Custom IMU sensing at 200Hz, Wi-Fi streaming, and a real-time monitoring dashboard. Currently moving from dev board to a custom 2-layer PCB carrier.
+- n8n orchestration, AI agents, MCP tool servers
+- Lead research, verification, and CRM ingestion
+- Telegram, WhatsApp, email, and Paystack flows
 
-**[Multi-Parameter Patient Monitoring PCB](https://github.com/BigSmartt01/Multi-parameter-Medical-Measurement-PCB)**
-Hardware design for a patient-side monitoring board (ESP32, ECG, SpO2, temperature, pressure sensing) paired with a Raspberry Pi node for ML-based arrhythmia detection. Full documentation and schematics included.
+Public work: [business-leads-scraper](https://github.com/BigSmartt01/business-leads-scraper) · [scholarship-tracker](https://github.com/BigSmartt01/scholarship-tracker) · [clean_energy_developer_vetting_automation](https://github.com/BigSmartt01/clean_energy_developer_vetting_automation)
 
-**EcoWise Energy Monitoring**
-Industrial energy monitoring firmware for ESP32-S3: dual-channel Modbus energy accounting, OTA update pipeline, encrypted BLE provisioning, FreeRTOS task architecture.
+## Embedded systems
 
-**[IoT Oxygen Concentrator Integration](https://github.com/BigSmartt01/IoT_O2_Concentrator)**
-Non-invasive purity monitoring and safety system for PSA oxygen concentrators. ESP32 + FreeRTOS, GSM-based SMS/voice alerts, relay-controlled compressor cutoff, and a custom fabricated PCB. Full docs and BOM included.
+- ESP32-S3 / C3 firmware on Zephyr, FreeRTOS, and ESP-IDF
+- High-voltage DC sensing, Modbus/RS485 telemetry, certificate-verified OTA
+- Healthtech hardware: fall detection, patient monitoring, oxygen safety
 
----
+Public work: [Fall_Sensor](https://github.com/BigSmartt01/Fall_Sensor) · [IoT_O2_Concentrator](https://github.com/BigSmartt01/IoT_O2_Concentrator) · [Multi-parameter-Medical-Measurement-PCB](https://github.com/BigSmartt01/Multi-parameter-Medical-Measurement-PCB)
 
-### 🛠️ Tech Stack
+ecoWise firmware and hardware stay in private repos. The public write-up is on the [portfolio](https://smartayodele.is-a.dev).
 
-`C/C++` `ESP32 / ESP32-S3` `STM32` `FreeRTOS` `KiCad` `Python` `Modbus / RS485` `BLE` `TinyML`
+## Stack
 
----
+**Automation:** n8n · MCP · Python · Docker · Crawl4AI · Twenty CRM · GitHub Actions
 
-### 🌐 Find me elsewhere
-
-- 🐦 X (Twitter): [@Smart__Ayo](https://x.com/Smart__Ayo)
-- 💼 LinkedIn: [linkedin.com/in/bigsmartt](https://www.linkedin.com/in/bigsmartt)
-- 🔧 Hackster: [hackster.io/BigSmartt](https://www.hackster.io/BigSmartt)
-
----
-
-*Building things I understand deeply, not just things that work.*
+**Embedded:** C / C++ · ESP32-S3 / C3 · Zephyr · FreeRTOS · ESP-IDF · KiCad · Modbus / RS485 · TinyML
